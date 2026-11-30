@@ -1,17 +1,14 @@
 {
-  "templateId": "nanopub-template",
-  "organizationId": "dsw",
-  "version": "1.20.0",
+  "version": "2.0.0",
   "name": "Nanopublication Template",
   "description": "Creating nanopublications for submissions",
   "license": "Apache-2.0",
-  "metamodelVersion": "18.0",
+  "metamodelVersion": "19.0",
   "allowedPackages": [
     {
-      "orgId": null,
-      "kmId": null,
       "minVersion": null,
-      "maxVersion": null
+      "maxVersion": null,
+      "id": null
     }
   ],
   "formats": [
@@ -73,5 +70,7 @@
       "!.env",
       "!env/"
     ]
-  }
+  },
+  "id": "dsw.nanopub-template",
+  "language": "en"
 }
