@@ -4,6 +4,10 @@ Creating nanopublications for submissions
 
 ## Changelog
 
+### 2.0.0
+
+- Update to metamodel 19.0 (FAIR Wizard 5.0)
+
 ### 1.20.0
 
 - Use `project` instead of `qtn` for consistency

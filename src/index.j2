@@ -12,8 +12,8 @@
     'tags': dc.project.project_tags,
   },
   'doc': {
-    'uuid': dc.doc.uuid,
-    'created_at': dc.doc.created_at|datetime_format("%Y-%m-%dT%H:%M:%SZ"),
+    'uuid': dc.document.uuid,
+    'created_at': dc.document.created_at|datetime_format("%Y-%m-%dT%H:%M:%SZ"),
   },
   'entity': dc.km,
   'submissions': {
@@ -30,7 +30,7 @@
 {#- Iterate for nanopubs -#}
 {{- traverse.traverseKm(dc.km) -}}
 {#- Nanopublication Index -#}
-{%- set index_uri = dc.config.client_url ~ "/" ~ dc.project.uuid ~ "/" ~ dc.doc.uuid ~ "/index" %}
+{%- set index_uri = dc.config.client_url ~ "/" ~ dc.project.uuid ~ "/" ~ dc.document.uuid ~ "/index" %}
 {%- if nanopub_index -%}
   {%- set index_vars = {
     'nanopub.index.before': '',
@@ -51,7 +51,7 @@
 {%- endif -%}
 {#- Nanopublication Extra -#}
 {%- set nanopub_extra = dc.km.a.get('nanopub.extra', '').lower() == 'true' -%}
-{%- set extra_uri = dc.config.client_url ~ "/" ~ dc.project.uuid ~ "/" ~ dc.doc.uuid %}
+{%- set extra_uri = dc.config.client_url ~ "/" ~ dc.project.uuid ~ "/" ~ dc.document.uuid %}
 {%- if nanopub_extra -%}
   {%- set extra_vars = {
     'nanopub.extra.before': '',
